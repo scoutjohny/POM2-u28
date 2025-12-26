@@ -1,0 +1,1 @@
+{"uuid":"40dba37b-bac8-4f2f-b062-946b257418a6","name":"tests.sauceDemoTest.setup","children":["3fcc03ab-52bb-4080-be4e-f5f4303d233c"],"description":"","befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1766773256388,"stop":1766773262103}],"afters":[],"start":1766773256387,"stop":1766773262104}
